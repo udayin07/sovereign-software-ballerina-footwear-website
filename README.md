@@ -1,4 +1,4 @@
-# soverign-software-ballerina-footwear-website
+# sovereign-software-ballerina-footwear-website
 Ballerina Footwear Business Management Website
 
 A role-based web application for running a footwear business, covering staff operations and a customer-facing store. Group 13 ("Sovereign Software") major project, University of KwaZulu-Natal, 2026.
